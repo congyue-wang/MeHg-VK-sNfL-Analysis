@@ -2,8 +2,6 @@
 # EHP | Dietary vitamin K modifies the MeHg - sNfL association
 # One script, executed top to bottom, builds every main and supplementary item
 # -----------------------------------------------------------------------------
-# Run:    "E:/R-4.4.2/bin/x64/Rscript.exe" "<this file>"
-# Input:  D:/EHP/2011-2014select.xlsx and the NHANES files in D:/EHP/nhanes/
 # Output: OUT (Section 0), with figures/{png,tif,eps,pdf} and tables/
 # Order:  main Figure 1-3, Table 1-2, TOC; supplement Figure S1-S7, Table S1-S2
 # Except Figure S1 (flow chart drawn in Word), every display item is computed from source data in this script.
@@ -13,8 +11,7 @@
 # Section 0  Global settings
 # =============================================================================
 
-ROOT <- "D:/EHP"
-OUT  <- "D:/EHP/EHP_Final_Code_20261129_v2"
+
 F_PNG <- file.path(OUT, "figures", "png")
 F_TIF <- file.path(OUT, "figures", "tif")
 F_EPS <- file.path(OUT, "figures", "eps")
