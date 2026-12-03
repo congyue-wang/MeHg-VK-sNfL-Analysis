@@ -2,8 +2,6 @@
 # EHP | 膳食维生素 K 对 MeHg - sNfL 关联的修饰作用
 # 一份代码，从上往下顺序生成全部正文图 / 正文表 / 附件图 / 附件表
 # -----------------------------------------------------------------------------
-# 运行： "E:/R-4.4.2/bin/x64/Rscript.exe" "<本文件>"
-# 源数据： D:/EHP/2011-2014select.xlsx 以及 D:/EHP/nhanes/ 下的 NHANES 文件
 # 输出： OUT（见第 0 部分），含 figures/{png,tif,eps,pdf} 与 tables/
 # 顺序：正文 Figure 1-3、Table 1-2、TOC；附件 Figure S1-S7、Table S1-S2
 # 除 Figure S1 流程图（Word 绘制）外，所有图表均由源数据在本脚本内计算并绘制。
@@ -13,8 +11,6 @@
 # 第 0 部分  全局设置
 # =============================================================================
 
-ROOT <- "D:/EHP"
-OUT  <- "D:/EHP/EHP_Final_Code_20261129_v2"
 F_PNG <- file.path(OUT, "figures", "png")
 F_TIF <- file.path(OUT, "figures", "tif")
 F_EPS <- file.path(OUT, "figures", "eps")
